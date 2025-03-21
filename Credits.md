@@ -1,4 +1,7 @@
-# Open source credits and references
+# Open Source is Super!
+The world of open source projects have made a lot of Web31 come to life. Combining these different puzzle pieces into a single coherent work has been a labor of love, and it wouldn't be possible without the wonderful projects and sources below!
+
+## Open Source Projects
 ### web3point1:  
 Jumping off point for design and basic window setup
 - https://github.com/ianrenton/web3point1 
@@ -45,3 +48,15 @@ Wordle game - Design inspired by “Windle”
 - https://github.com/Kaushik268mlore/THE-WORDLE
 - https://www.dialup.net/windle/
 
+## Other (Very) Important Sources:
+### GUIdebook:
+Hundreds of UI screenshots and even some system icons, all at their original/native resolution.
+- https://guidebookgallery.org/screenshots/win31
+
+### ToastyTech - Windows 3.1
+Even more UI screenshots, and more obscure dialogs and popups that I couldn't find anywhere else (outside of emulation).
+- http://toastytech.com/guis/win31.html
+
+### Project Zero: The Windows Registry
+Super detailed look under-the-hood at how the modern Windows registry came to be, provided some UI screenshots and functionality hints I likely would've missed otherwise.
+- https://googleprojectzero.blogspot.com/2024/04/the-windows-registry-adventure-2.html
